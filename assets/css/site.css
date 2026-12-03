@@ -512,7 +512,7 @@ footer i {margin:0 6px}
 .research-wrap {padding-top:9px}
 .research-detail {padding-top:38px;padding-bottom:40px}
 .research-detail .section-heading {margin-bottom:12px}
-.research-lede {max-width:85ch;font-size:15px;line-height:1.85;color:var(--secondary);margin:0 0 30px}
+.research-lede {max-width:100%;font-size:15px;line-height:1.85;color:var(--secondary);margin:0 0 30px}
 .research-topics {border-top:1px solid var(--edge)}
 .research-topic {display:grid;grid-template-columns:60px minmax(0,1fr);gap:16px;border-bottom:1px solid var(--edge);padding:25px 0}
 .research-index {font:650 13px/1.6 var(--sans,system-ui);color:var(--red)}
